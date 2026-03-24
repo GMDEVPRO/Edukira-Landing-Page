@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="description" content="Edukira — Plateforme de gestion scolaire simple, accessible et adaptée aux réalités locales. Élèves, notes, présences, paiements Mobile Money."/>
+<title>Edukira — Smart School Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="edukira.css"/>
+</head>
+<body>
+
+<!-- ═══ LANG TOGGLE ═══ -->
+<div class="lang-toggle">
+  <button class="lt active" onclick="setLang('fr',this)">FR</button>
+  <button class="lt" onclick="setLang('en',this)">EN</button>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar">
+  <a href="#hero" class="nav-logo">
+    <div class="nav-logo-icon">🎓</div>
+    <div class="nav-logo-name">Edukira<span class="nav-logo-dot">.</span></div>
+  </a>
+
+  <div class="nav-links">
+    <a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a>
+    <a href="#pricing"  data-fr="Tarifs"          data-en="Pricing">Tarifs</a>
+    <a href="#countries" data-fr="Pays"           data-en="Countries">Pays</a>
+    <a href="#demo"     data-fr="Démo"            data-en="Demo">Démo</a>
+    <a href="#contact"  data-fr="Contact"         data-en="Contact">Contact</a>
+  </div>
+
+  <div class="nav-right">
+    <button class="nav-cta" data-scroll="#demo"
+      data-fr="Demander une démo" data-en="Request a demo">Demander une démo</button>
+    <button class="nav-burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ MOBILE MENU ═══ -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a>
+  <a href="#pricing"  data-fr="Tarifs"          data-en="Pricing">Tarifs</a>
+  <a href="#countries" data-fr="Pays"           data-en="Countries">Pays</a>
+  <a href="#demo"     data-fr="Démo"            data-en="Demo">Démo</a>
+  <a href="#contact"  data-fr="Contact"         data-en="Contact">Contact</a>
+  <button class="mobile-cta" data-scroll="#demo"
+    data-fr="🚀 Demander une démo gratuite" data-en="🚀 Request a free demo">
+    🚀 Demander une démo gratuite
+  </button>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-pattern"></div>
+  <div class="hero-blob"></div>
+
+  <div class="hero-content">
+    <h1 class="hero-title">
+      <span data-fr="La gestion scolaire" data-en="School management">La gestion scolaire</span><br/>
+      <em data-fr="réinventée." data-en="reinvented.">réinventée.</em>
+    </h1>
+    <p class="hero-sub"
+       data-fr="Edukira centralise élèves, notes, présences et paiements dans une plateforme simple, rapide et accessible — même avec une connexion limitée."
+       data-en="Edukira centralises students, grades, attendance and payments in one simple, fast and accessible platform — even with a limited connection.">
+      Edukira centralise élèves, notes, présences et paiements dans une plateforme simple, rapide et accessible — même avec une connexion limitée.
+    </p>
+    <div class="hero-actions">
+      <a href="#demo" class="btn-primary"
+         data-fr="🚀 Essai gratuit 30 jours" data-en="🚀 Free 30-day trial">
+        🚀 Essai gratuit 30 jours
+      </a>
+      <a href="#features" class="btn-secondary"
+         data-fr="Voir les fonctionnalités →" data-en="See features →">
+        Voir les fonctionnalités →
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="hero-stat-val">10</div>
+        <div class="hero-stat-lbl" data-fr="Pays couverts" data-en="Countries covered">Pays couverts</div>
+      </div>
+      <div>
+        <div class="hero-stat-val">3</div>
+        <div class="hero-stat-lbl" data-fr="Langues · FR · AR · EN" data-en="Languages · FR · AR · EN">Langues · FR · AR · EN</div>
+      </div>
+      <div>
+        <div class="hero-stat-val">Wave</div>
+        <div class="hero-stat-lbl" data-fr="Orange Money · MTN MoMo" data-en="Orange Money · MTN MoMo">Orange Money · MTN MoMo</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mini Dashboard Preview -->
+  <div class="hero-visual">
+    <div class="mini-dash">
+      <div class="md-header">
+        <div class="md-icon">🎓</div>
+        <div>
+          <div class="md-title">Edukira</div>
+          <div class="md-sub">Lycée Technique de Dakar</div>
+        </div>
+      </div>
+      <div class="md-body">
+        <div class="md-stats">
+          <div class="md-stat" style="border-color:#1249A0;background:#F0F4FB;">
+            <div class="md-stat-lbl">Élèves</div>
+            <div class="md-stat-val" style="color:#1249A0;">247</div>
+          </div>
+          <div class="md-stat" style="border-color:#059669;background:#F0FDF4;">
+            <div class="md-stat-lbl">Revenus</div>
+            <div class="md-stat-val" style="color:#059669;">3,2M</div>
+          </div>
+          <div class="md-stat" style="border-color:#F59E0B;background:#FFFBEB;">
+            <div class="md-stat-lbl">Moyenne</div>
+            <div class="md-stat-val" style="color:#F59E0B;">13,4</div>
+          </div>
+          <div class="md-stat" style="border-color:#DC2626;background:#FEF2F2;">
+            <div class="md-stat-lbl">Impayés</div>
+            <div class="md-stat-val" style="color:#DC2626;">18</div>
+          </div>
+        </div>
+        <div class="md-table">
+          <div class="md-tr" style="background:#F0F4FB;">
+            <strong style="font-size:8px;color:#888;flex:1;">ÉLÈVE</strong>
+            <strong style="font-size:8px;color:#888;">STATUT</strong>
+          </div>
+          <div class="md-tr">
+            <div class="md-av" style="background:#1249A0;">AD</div>
+            <span style="flex:1;font-weight:600;">Aminata Diallo</span>
+            <span class="md-badge" style="background:#D1FAE5;color:#065F46;">À jour</span>
+          </div>
+          <div class="md-tr">
+            <div class="md-av" style="background:#F59E0B;">IK</div>
+            <span style="flex:1;font-weight:600;">Ibrahim Konaté</span>
+            <span class="md-badge" style="background:#FEE2E2;color:#991B1B;">Impayé</span>
+          </div>
+          <div class="md-tr">
+            <div class="md-av" style="background:#059669;">MM</div>
+            <span style="flex:1;font-weight:600;">Mariama Mbaye</span>
+            <span class="md-badge" style="background:#D1FAE5;color:#065F46;">À jour</span>
+          </div>
+        </div>
+        <div class="md-prog">
+          <div class="md-prog-lbl">
+            <span>Taux de recouvrement — Mars</span>
+            <span style="font-weight:700;">76%</span>
+          </div>
+          <div class="md-prog-bar"><div class="md-prog-fill" style="width:76%;"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FEATURES ═══ -->
+<section id="features" class="reveal">
+  <div class="section-label" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</div>
+  <h2 class="section-title"
+      data-fr="Tout ce dont votre établissement a besoin"
+      data-en="Everything your institution needs">
+    Tout ce dont votre établissement a besoin
+  </h2>
+  <p class="section-sub"
+     data-fr="Une plateforme complète pour écoles, lycées, universités et instituts. Simple à prendre en main, puissante à l'usage."
+     data-en="A complete platform for schools, high schools, universities and institutes. Simple to start, powerful in use.">
+    Une plateforme complète pour écoles, lycées, universités et instituts. Simple à prendre en main, puissante à l'usage.
+  </p>
+  <div class="features-grid">
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">👨‍🎓</div>
+      <div class="feat-title" data-fr="Gestion des élèves" data-en="Student management">Gestion des élèves</div>
+      <div class="feat-desc"
+           data-fr="Inscriptions en ligne, dossiers complets, communication parents via SMS et WhatsApp automatiques."
+           data-en="Online enrolments, complete records, parent communication via automatic SMS and WhatsApp.">
+        Inscriptions en ligne, dossiers complets, communication parents via SMS et WhatsApp automatiques.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">SMS</span>
+        <span class="feat-tag">WhatsApp</span>
+        <span class="feat-tag">PDF</span>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">📋</div>
+      <div class="feat-title" data-fr="Présences & Assiduité" data-en="Attendance tracking">Présences & Assiduité</div>
+      <div class="feat-desc"
+           data-fr="Appel quotidien par classe. Alertes automatiques aux parents en cas d'absence. Taux de présence en temps réel."
+           data-en="Daily roll call by class. Automatic alerts to parents on absence. Real-time attendance rates.">
+        Appel quotidien par classe. Alertes automatiques aux parents en cas d'absence.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">Temps réel</span>
+        <span class="feat-tag">Alertes auto</span>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">📝</div>
+      <div class="feat-title" data-fr="Notes & Bulletins PDF" data-en="Grades & PDF Reports">Notes & Bulletins PDF</div>
+      <div class="feat-desc"
+           data-fr="Saisie, calcul automatique des moyennes, publication et génération de bulletins PDF envoyés par WhatsApp."
+           data-en="Entry, automatic average calculation, publication and PDF report generation sent via WhatsApp.">
+        Saisie, calcul automatique, publication et bulletins PDF envoyés par WhatsApp.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">PDF iText8</span>
+        <span class="feat-tag">WhatsApp</span>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">💳</div>
+      <div class="feat-title" data-fr="Paiements Mobile Money" data-en="Mobile Money Payments">Paiements Mobile Money</div>
+      <div class="feat-desc"
+           data-fr="Intégration native Wave, Orange Money, MTN MoMo. Confirmation automatique, reçus PDF et suivi des impayés."
+           data-en="Native Wave, Orange Money, MTN MoMo integration. Automatic confirmation, PDF receipts and overdue tracking.">
+        Intégration native Wave, Orange Money, MTN MoMo. Confirmation automatique et reçus PDF.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">Wave</span>
+        <span class="feat-tag">Orange Money</span>
+        <span class="feat-tag">MTN MoMo</span>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">📊</div>
+      <div class="feat-title" data-fr="Dashboard & Rankings" data-en="Dashboard & Rankings">Dashboard & Rankings</div>
+      <div class="feat-desc"
+           data-fr="Vue d'ensemble en temps réel. Ranking national entre établissements par pays, calculé automatiquement."
+           data-en="Real-time overview. National ranking between institutions by country, calculated automatically.">
+        Vue d'ensemble en temps réel. Ranking national entre établissements par pays.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">Ranking</span>
+        <span class="feat-tag">Temps réel</span>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-ico">📱</div>
+      <div class="feat-title" data-fr="PWA · Fonctionne hors ligne" data-en="PWA · Works offline">PWA · Fonctionne hors ligne</div>
+      <div class="feat-desc"
+           data-fr="Utilisable sans internet. Synchronisation automatique à la reconnexion. Conçu pour les zones à faible connectivité."
+           data-en="Usable without internet. Automatic sync on reconnection. Designed for low-connectivity areas.">
+        Utilisable sans internet. Sync automatique. Conçu pour les zones à faible connectivité.
+      </div>
+      <div class="feat-tags">
+        <span class="feat-tag">Offline</span>
+        <span class="feat-tag">PWA</span>
+        <span class="feat-tag">Sync auto</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ HOW IT WORKS ═══ -->
+<section id="how">
+  <div class="section-label" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</div>
+  <h2 class="section-title"
+      data-fr="Opérationnel en 24 heures"
+      data-en="Up and running in 24 hours">
+    Opérationnel en 24 heures
+  </h2>
+  <div class="steps reveal">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-title" data-fr="Inscription" data-en="Sign up">Inscription</div>
+      <div class="step-desc"
+           data-fr="Créez votre compte en 4 étapes simples. Choisissez votre plan."
+           data-en="Create your account in 4 simple steps. Choose your plan.">
+        Créez votre compte en 4 étapes. Choisissez votre plan.
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-title" data-fr="Configuration" data-en="Setup">Configuration</div>
+      <div class="step-desc"
+           data-fr="Importez vos élèves, configurez les classes, connectez Mobile Money."
+           data-en="Import your students, set up classes, connect Mobile Money.">
+        Importez élèves, configurez les classes, connectez Mobile Money.
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-title" data-fr="Utilisation" data-en="Use it">Utilisation</div>
+      <div class="step-desc"
+           data-fr="Gérez tout depuis votre tableau de bord. Notes, présences, paiements."
+           data-en="Manage everything from your dashboard. Grades, attendance, payments.">
+        Gérez tout depuis votre tableau de bord en un seul endroit.
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-title" data-fr="Croissance" data-en="Growth">Croissance</div>
+      <div class="step-desc"
+           data-fr="Suivez vos performances et montez dans le ranking national."
+           data-en="Track your performance and climb the national ranking.">
+        Suivez vos performances et montez dans le ranking national.
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section id="pricing">
+  <div class="section-label" data-fr="Tarifs simples" data-en="Simple pricing">Tarifs simples</div>
+  <h2 class="section-title"
+      data-fr="Un plan pour chaque établissement"
+      data-en="A plan for every institution">
+    Un plan pour chaque établissement
+  </h2>
+  <p class="section-sub"
+     data-fr="30 jours d'essai gratuit. Sans carte bancaire. Annulable à tout moment."
+     data-en="30-day free trial. No credit card. Cancel anytime.">
+    30 jours d'essai gratuit. Sans carte bancaire. Annulable à tout moment.
+  </p>
+  <div class="plans reveal">
+
+    <div class="plan">
+      <div class="plan-name">Starter</div>
+      <div class="plan-price">29€ <span data-fr="/mois" data-en="/month">/mois</span></div>
+      <div class="plan-desc" data-fr="Jusqu'à 200 élèves" data-en="Up to 200 students">Jusqu'à 200 élèves</div>
+      <ul class="plan-features">
+        <li data-fr="Gestion des élèves" data-en="Student management">Gestion des élèves</li>
+        <li data-fr="Notes & bulletins PDF" data-en="Grades & PDF reports">Notes & bulletins PDF</li>
+        <li data-fr="SMS inclus" data-en="SMS included">SMS inclus</li>
+        <li data-fr="Portal élèves" data-en="Student portal">Portal élèves</li>
+        <li data-fr="Support email" data-en="Email support">Support email</li>
+      </ul>
+      <button class="plan-btn" data-scroll="#demo"
+              data-fr="Commencer gratuitement" data-en="Start for free">
+        Commencer gratuitement
+      </button>
+    </div>
+
+    <div class="plan featured">
+      <div class="plan-popular" data-fr="Le plus populaire" data-en="Most popular">Le plus populaire</div>
+      <div class="plan-name">Pro</div>
+      <div class="plan-price">69€ <span data-fr="/mois" data-en="/month">/mois</span></div>
+      <div class="plan-desc" data-fr="Jusqu'à 1000 élèves" data-en="Up to 1000 students">Jusqu'à 1000 élèves</div>
+      <ul class="plan-features">
+        <li data-fr="Tout Starter +" data-en="Everything in Starter +">Tout Starter +</li>
+        <li data-fr="SMS + WhatsApp" data-en="SMS + WhatsApp">SMS + WhatsApp</li>
+        <li data-fr="Wave · Orange Money · MTN" data-en="Wave · Orange Money · MTN">Wave · Orange Money · MTN</li>
+        <li data-fr="Présences & alertes" data-en="Attendance & alerts">Présences & alertes</li>
+        <li data-fr="Rapports avancés" data-en="Advanced reports">Rapports avancés</li>
+        <li data-fr="Ranking national" data-en="National ranking">Ranking national</li>
+        <li data-fr="Support prioritaire" data-en="Priority support">Support prioritaire</li>
+      </ul>
+      <button class="plan-btn" data-scroll="#demo"
+              data-fr="Commencer gratuitement" data-en="Start for free">
+        Commencer gratuitement
+      </button>
+    </div>
+
+    <div class="plan">
+      <div class="plan-name">Enterprise</div>
+      <div class="plan-price">149€ <span data-fr="/mois" data-en="/month">/mois</span></div>
+      <div class="plan-desc" data-fr="Élèves illimités" data-en="Unlimited students">Élèves illimités</div>
+      <ul class="plan-features">
+        <li data-fr="Tout Pro +" data-en="Everything in Pro +">Tout Pro +</li>
+        <li data-fr="Multi-campus" data-en="Multi-campus">Multi-campus</li>
+        <li data-fr="API dédiée" data-en="Dedicated API">API dédiée</li>
+        <li data-fr="Marketplace matériaux" data-en="Materials marketplace">Marketplace matériaux</li>
+        <li data-fr="SLA garanti" data-en="Guaranteed SLA">SLA garanti</li>
+        <li data-fr="Gestionnaire dédié" data-en="Dedicated manager">Gestionnaire dédié</li>
+      </ul>
+      <button class="plan-btn" data-scroll="#contact"
+              data-fr="Nous contacter" data-en="Contact us">
+        Nous contacter
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ COUNTRIES ═══ -->
+<section id="countries" class="reveal">
+  <div class="section-label" data-fr="Couverture" data-en="Coverage">Couverture</div>
+  <h2 class="section-title"
+      data-fr="10 pays, une seule plateforme"
+      data-en="10 countries, one platform">
+    10 pays, une seule plateforme
+  </h2>
+  <p class="section-sub"
+     data-fr="Chaque pays dispose de sa propre configuration : monnaie locale, opérateurs de paiement et calendrier académique."
+     data-en="Each country has its own setup: local currency, payment operators and academic calendar.">
+    Chaque pays a sa propre configuration : monnaie, opérateurs et calendrier académique.
+  </p>
+  <div class="countries-grid">
+    <div class="country-card">
+      <div class="country-flag">🇸🇳</div>
+      <div class="country-name">Sénégal</div>
+      <div class="country-currency">XOF</div>
+      <div class="country-payments"><span class="cp-tag">Wave</span><span class="cp-tag">Orange</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇨🇮</div>
+      <div class="country-name">Côte d'Ivoire</div>
+      <div class="country-currency">XOF</div>
+      <div class="country-payments"><span class="cp-tag">Wave</span><span class="cp-tag">MTN</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇲🇱</div>
+      <div class="country-name">Mali</div>
+      <div class="country-currency">XOF</div>
+      <div class="country-payments"><span class="cp-tag">Orange</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇬🇳</div>
+      <div class="country-name">Guinée</div>
+      <div class="country-currency">GNF</div>
+      <div class="country-payments"><span class="cp-tag">Orange</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇨🇻</div>
+      <div class="country-name">Cabo Verde</div>
+      <div class="country-currency">CVE</div>
+      <div class="country-payments"><span class="cp-tag">—</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇳🇬</div>
+      <div class="country-name">Nigeria</div>
+      <div class="country-currency">NGN</div>
+      <div class="country-payments"><span class="cp-tag">MTN</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇨🇲</div>
+      <div class="country-name">Cameroun</div>
+      <div class="country-currency">XAF</div>
+      <div class="country-payments"><span class="cp-tag">Orange</span><span class="cp-tag">MTN</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇬🇭</div>
+      <div class="country-name">Ghana</div>
+      <div class="country-currency">GHS</div>
+      <div class="country-payments"><span class="cp-tag">Airtel</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇰🇪</div>
+      <div class="country-name">Kenya</div>
+      <div class="country-currency">KES</div>
+      <div class="country-payments"><span class="cp-tag">M-Pesa</span></div>
+    </div>
+    <div class="country-card">
+      <div class="country-flag">🇲🇦</div>
+      <div class="country-name">Maroc</div>
+      <div class="country-currency">MAD</div>
+      <div class="country-payments"><span class="cp-tag">—</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ DEMO ═══ -->
+<section id="demo" class="reveal">
+  <div class="section-label" data-fr="Démo gratuite" data-en="Free demo">Démo gratuite</div>
+  <h2 class="section-title"
+      data-fr="Voyez Edukira en action"
+      data-en="See Edukira in action">
+    Voyez Edukira en action
+  </h2>
+  <div class="demo-wrap">
+    <div class="demo-form">
+      <h3 data-fr="Demander une démo" data-en="Request a demo">Demander une démo</h3>
+      <p data-fr="Un conseiller vous contactera sous 24 heures." data-en="An advisor will contact you within 24 hours.">Un conseiller vous contactera sous 24 heures.</p>
+      <div class="form-row">
+        <div class="fg">
+          <label data-fr="Prénom *" data-en="First name *">Prénom *</label>
+          <input type="text" placeholder="Mamadou" autocomplete="given-name"/>
+        </div>
+        <div class="fg">
+          <label data-fr="Nom *" data-en="Last name *">Nom *</label>
+          <input type="text" placeholder="Diallo" autocomplete="family-name"/>
+        </div>
+      </div>
+      <div class="fg">
+        <label data-fr="Email *" data-en="Email *">Email *</label>
+        <input type="email" placeholder="directeur@ecole.sn" autocomplete="email"/>
+      </div>
+      <div class="fg">
+        <label data-fr="Type d'établissement *" data-en="Institution type *">Type d'établissement *</label>
+        <select>
+          <option data-fr="Sélectionner..." data-en="Select...">Sélectionner...</option>
+          <option data-fr="École primaire" data-en="Primary school">École primaire</option>
+          <option data-fr="Lycée / Collège" data-en="Secondary school">Lycée / Collège</option>
+          <option data-fr="Université" data-en="University">Université</option>
+          <option data-fr="Institut technique" data-en="Technical institute">Institut technique</option>
+          <option data-fr="Centre de formation" data-en="Training centre">Centre de formation</option>
+        </select>
+      </div>
+      <div class="form-row">
+        <div class="fg">
+          <label data-fr="Pays *" data-en="Country *">Pays *</label>
+          <select>
+            <option>Sénégal</option>
+            <option>Côte d'Ivoire</option>
+            <option>Mali</option>
+            <option>Guinée</option>
+            <option>Cabo Verde</option>
+            <option>Nigeria</option>
+            <option>Cameroun</option>
+            <option>Ghana</option>
+            <option>Kenya</option>
+            <option>Maroc</option>
+            <option data-fr="Autre" data-en="Other">Autre</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label data-fr="Nbre d'élèves" data-en="Nr of students">Nbre d'élèves</label>
+          <select>
+            <option data-fr="Moins de 100" data-en="Less than 100">Moins de 100</option>
+            <option>100 – 500</option>
+            <option>500 – 1 000</option>
+            <option data-fr="Plus de 1 000" data-en="More than 1 000">Plus de 1 000</option>
+          </select>
+        </div>
+      </div>
+      <button class="submit-btn"
+              data-fr="📅 Réserver ma démo gratuite"
+              data-en="📅 Book my free demo">
+        📅 Réserver ma démo gratuite
+      </button>
+    </div>
+
+    <div class="demo-info">
+      <div class="demo-point">
+        <div class="dp-ico">⚡</div>
+        <div>
+          <div class="dp-title" data-fr="Démo en 30 minutes" data-en="30-minute demo">Démo en 30 minutes</div>
+          <div class="dp-desc"
+               data-fr="Démonstration complète adaptée à votre type d'établissement."
+               data-en="Complete demonstration tailored to your institution type.">
+            Démonstration complète adaptée à votre type d'établissement.
+          </div>
+        </div>
+      </div>
+      <div class="demo-point">
+        <div class="dp-ico">🔒</div>
+        <div>
+          <div class="dp-title" data-fr="Sans engagement" data-en="No commitment">Sans engagement</div>
+          <div class="dp-desc"
+               data-fr="30 jours gratuits, sans carte bancaire. Annulez à tout moment."
+               data-en="30 days free, no credit card. Cancel anytime.">
+            30 jours gratuits, sans carte bancaire. Annulez à tout moment.
+          </div>
+        </div>
+      </div>
+      <div class="demo-point">
+        <div class="dp-ico">🌍</div>
+        <div>
+          <div class="dp-title" data-fr="Support multilingue" data-en="Multilingual support">Support multilingue</div>
+          <div class="dp-desc"
+               data-fr="Notre équipe parle français, anglais et arabe. Disponible 6j/7."
+               data-en="Our team speaks French, English and Arabic. Available 6 days/7.">
+            Notre équipe parle français, anglais et arabe. Disponible 6j/7.
+          </div>
+        </div>
+      </div>
+      <div class="demo-point">
+        <div class="dp-ico">📱</div>
+        <div>
+          <div class="dp-title" data-fr="Mobile Money inclus" data-en="Mobile Money included">Mobile Money inclus</div>
+          <div class="dp-desc"
+               data-fr="Configuration Wave, Orange Money et MTN MoMo incluse dans la démo."
+               data-en="Wave, Orange Money and MTN MoMo setup included in the demo.">
+            Configuration Wave, Orange Money et MTN MoMo incluse dans la démo.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="section-label" data-fr="Contact & Événements" data-en="Contact & Events">Contact & Événements</div>
+  <h2 class="section-title" data-fr="Rencontrons-nous" data-en="Let's meet">Rencontrons-nous</h2>
+  <div class="contact-grid reveal">
+
+    <div class="contact-info">
+      <div class="ci-item">
+        <div class="ci-ico">📧</div>
+        <div>
+          <div class="ci-label">Email</div>
+          <div class="ci-value">contact@edukira.com</div>
+        </div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-ico">💬</div>
+        <div>
+          <div class="ci-label">WhatsApp</div>
+          <div class="ci-value">+353 (0) — — — —</div>
+        </div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-ico">🏢</div>
+        <div>
+          <div class="ci-label" data-fr="Siège" data-en="Headquarters">Siège</div>
+          <div class="ci-value" data-fr="Irlande · Afrique de l'Ouest" data-en="Ireland · West Africa">Irlande · Afrique de l'Ouest</div>
+        </div>
+      </div>
+      <div class="ci-item">
+        <div class="ci-ico">🌐</div>
+        <div>
+          <div class="ci-label">LinkedIn</div>
+          <div class="ci-value">linkedin.com/company/edukira</div>
+        </div>
+      </div>
+      <div style="padding:16px;background:rgba(29,158,117,0.1);border:1px solid rgba(29,158,117,0.2);border-radius:12px;">
+        <div style="font-size:11px;color:rgba(255,255,255,0.5);margin-bottom:8px;"
+             data-fr="Interface disponible en" data-en="Interface available in">Interface disponible en</div>
+        <div class="langs-wrap">
+          <span class="lang-chip active">Français</span>
+          <span class="lang-chip inactive">English</span>
+          <span class="lang-chip inactive">العربية</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-events">
+      <div class="ce-title" data-fr="🗓 Retrouvez-nous en 2026" data-en="🗓 Find us in 2026">🗓 Retrouvez-nous en 2026</div>
+      <div class="event-item">
+        <div class="event-date"><div class="event-month">AVR</div><div class="event-day">10</div></div>
+        <div>
+          <div class="event-name">African Education Festival</div>
+          <div class="event-loc">📍 Johannesburg, Afrique du Sud</div>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="event-month">JUN</div><div class="event-day">3</div></div>
+        <div>
+          <div class="event-name">eLearning Africa 2026</div>
+          <div class="event-loc">📍 Accra, Ghana · Plus grand événement EdTech</div>
+        </div>
+      </div>
+      <div class="event-item">
+        <div class="event-date"><div class="event-month">JUN</div><div class="event-day">8</div></div>
+        <div>
+          <div class="event-name">AEEF 2026</div>
+          <div class="event-loc">📍 Cameroun · Engineering Education Forum</div>
+        </div>
+      </div>
+      <div class="event-note"
+           data-fr="Vous participez à un de ces événements ? Écrivez-nous pour organiser une rencontre."
+           data-en="Attending one of these events? Write to us to arrange a meeting.">
+        Vous participez à un de ces événements ? Écrivez-nous pour organiser une rencontre.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="footer-logo">
+    <div class="nav-logo-icon" style="width:30px;height:30px;font-size:14px;">🎓</div>
+    <div class="footer-logo-name">Edukira<span style="color:var(--green);">.</span></div>
+  </div>
+  <div class="footer-copy"
+       data-fr="© 2026 Edukira · Smart School Management · Tous droits réservés"
+       data-en="© 2026 Edukira · Smart School Management · All rights reserved">
+    © 2026 Edukira · Smart School Management · Tous droits réservés
+  </div>
+  <div class="footer-links">
+    <a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a>
+    <a href="#pricing"  data-fr="Tarifs"          data-en="Pricing">Tarifs</a>
+    <a href="#demo"     data-fr="Démo"            data-en="Démo">Démo</a>
+    <a href="#contact"  data-fr="Contact"         data-en="Contact">Contact</a>
+  </div>
+</footer>
+
+<script src="edukira.js"></script>
+</body>
+</html>
